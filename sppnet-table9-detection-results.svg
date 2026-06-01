@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" role="img" aria-labelledby="title desc">
+  <title id="title">Table 9 Detection results on Pascal VOC 2007</title>
+  <desc id="desc">Detection results comparing SPP one scale, SPP five scales, and R-CNN on Pascal VOC 2007.</desc>
+  <defs>
+    <style>
+      .label { font: 500 30px "Times New Roman", serif; fill: #111; }
+      .cell { font: 30px "Times New Roman", serif; fill: #111; }
+      .small { font: 27px "Times New Roman", serif; fill: #111; }
+      .caption { font: 28px "Times New Roman", serif; fill: #111; }
+      .bold { font-weight: 700; }
+      .line { stroke: #111; stroke-width: 1.5; }
+      .thin { stroke: #111; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="620" fill="#fff"/>
+
+  <line x1="42" y1="38" x2="878" y2="38" class="line"/>
+  <line x1="42" y1="130" x2="878" y2="130" class="line"/>
+  <line x1="42" y1="340" x2="878" y2="340" class="line"/>
+  <line x1="42" y1="424" x2="878" y2="424" class="line"/>
+  <line x1="42" y1="512" x2="878" y2="512" class="line"/>
+  <line x1="360" y1="38" x2="360" y2="512" class="line"/>
+
+  <text x="455" y="72" text-anchor="middle" class="cell">SPP (1-sc)</text>
+  <text x="455" y="112" text-anchor="middle" class="cell">(ZF-5)</text>
+  <text x="615" y="72" text-anchor="middle" class="cell">SPP (5-sc)</text>
+  <text x="615" y="112" text-anchor="middle" class="cell">(ZF-5)</text>
+  <text x="780" y="72" text-anchor="middle" class="cell">R-CNN</text>
+  <text x="780" y="112" text-anchor="middle" class="cell">(Alex-5)</text>
+
+  <text x="250" y="168" text-anchor="middle" class="label">pool<tspan baseline-shift="sub" font-size="21">5</tspan></text>
+  <text x="455" y="168" text-anchor="middle" class="cell">43.0</text>
+  <text x="615" y="168" text-anchor="middle" class="cell" text-decoration="underline">44.9</text>
+  <text x="780" y="168" text-anchor="middle" class="cell">44.2</text>
+
+  <text x="250" y="210" text-anchor="middle" class="label">fc<tspan baseline-shift="sub" font-size="21">6</tspan></text>
+  <text x="455" y="210" text-anchor="middle" class="cell">42.5</text>
+  <text x="615" y="210" text-anchor="middle" class="cell">44.8</text>
+  <text x="780" y="210" text-anchor="middle" class="cell" text-decoration="underline">46.2</text>
+
+  <text x="250" y="252" text-anchor="middle" class="label">ftfc<tspan baseline-shift="sub" font-size="21">6</tspan></text>
+  <text x="455" y="252" text-anchor="middle" class="cell">52.3</text>
+  <text x="615" y="252" text-anchor="middle" class="cell" text-decoration="underline">53.7</text>
+  <text x="780" y="252" text-anchor="middle" class="cell">53.1</text>
+
+  <text x="250" y="294" text-anchor="middle" class="label">ftfc<tspan baseline-shift="sub" font-size="21">7</tspan></text>
+  <text x="455" y="294" text-anchor="middle" class="cell">54.5</text>
+  <text x="615" y="294" text-anchor="middle" class="cell" text-decoration="underline">55.2</text>
+  <text x="780" y="294" text-anchor="middle" class="cell">54.2</text>
+
+  <text x="250" y="326" text-anchor="middle" class="label">ftfc<tspan baseline-shift="sub" font-size="21">7</tspan> bb</text>
+  <text x="455" y="326" text-anchor="middle" class="cell">58.0</text>
+  <text x="615" y="326" text-anchor="middle" class="cell bold">59.2</text>
+  <text x="780" y="326" text-anchor="middle" class="cell">58.5</text>
+
+  <text x="250" y="378" text-anchor="middle" class="label">conv time (GPU)</text>
+  <text x="455" y="378" text-anchor="middle" class="cell">0.053s</text>
+  <text x="615" y="378" text-anchor="middle" class="cell">0.293s</text>
+  <text x="780" y="378" text-anchor="middle" class="cell">8.96s</text>
+
+  <text x="250" y="416" text-anchor="middle" class="label">fc time (GPU)</text>
+  <text x="455" y="416" text-anchor="middle" class="cell">0.089s</text>
+  <text x="615" y="416" text-anchor="middle" class="cell">0.089s</text>
+  <text x="780" y="416" text-anchor="middle" class="cell">0.07s</text>
+
+  <text x="250" y="468" text-anchor="middle" class="label">total time (GPU)</text>
+  <text x="455" y="468" text-anchor="middle" class="cell">0.142s</text>
+  <text x="615" y="468" text-anchor="middle" class="cell">0.382s</text>
+  <text x="780" y="468" text-anchor="middle" class="cell">9.03s</text>
+
+  <text x="250" y="504" text-anchor="middle" class="label">speedup (<tspan font-style="italic">vs.</tspan> RCNN)</text>
+  <text x="455" y="504" text-anchor="middle" class="cell bold">64×</text>
+  <text x="615" y="504" text-anchor="middle" class="cell bold">24×</text>
+  <text x="780" y="504" text-anchor="middle" class="cell">-</text>
+
+  <text x="42" y="566" class="caption">Table 9: Detection results (mAP) on Pascal VOC 2007.</text>
+  <text x="42" y="604" class="caption">“ft” and “bb” denote fine-tuning and bounding box regression.</text>
+</svg>
